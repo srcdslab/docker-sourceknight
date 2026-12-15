@@ -1,5 +1,5 @@
 # syntax = docker/dockerfile:1.4
-FROM python:3.10-slim as root
+FROM python:3.13-slim as root
 
 ARG SOURCEKNIGHT_VERSION
 
