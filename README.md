@@ -2,7 +2,7 @@
 
 This repository defines the unofficial [sourceknight](https://github.com/tmick0/sourceknight) docker image.
 
-* [python 3.10-slim](python/3.10-slim)
+* [python 3.13-slim](python/3.13-slim)
 
 which are published to [ghcr.io](https://github.com/srcdslab/docker-sourceknight/pkgs/container/docker-sourceknight).
 
@@ -41,5 +41,5 @@ docker run --rm \
 
 ```bash
 export SOURCEKNIGHT_VERSION="0.3.0"
-docker build --build-arg SOURCEKNIGHT_VERSION=$SOURCEKNIGHT_VERSION -t sourceknight:$SOURCEKNIGHT_VERSION python/3.10-slim --target rootless
+docker build --build-arg SOURCEKNIGHT_VERSION=$SOURCEKNIGHT_VERSION -t sourceknight:$SOURCEKNIGHT_VERSION python/3.13-slim --target rootless
 ```
